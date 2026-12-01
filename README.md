@@ -84,17 +84,6 @@ src/
 
 ---
 
-## Deployment
-
-The project deploys to **Cloudflare Workers**, configured via `wrangler.jsonc`:
-
-```sh
-npm run build
-npx wrangler deploy
-```
-
-This builds the TanStack Start app to `.output/` and deploys the server bundle and static assets as defined in `wrangler.jsonc`.
-
 ---
 
 
